@@ -22,6 +22,9 @@ Un solo calendario para todas las cuentas. Una línea por video:
 | descripcion | caption aprobado, entre comillas dobles | "La historia detrás de..." |
 | estado | pendiente / publicado / error | pendiente |
 
+## Horarios de publicación
+La tarea automática corre 3 veces al día: **10:00, 18:00 y 20:00 (hora de Chile)**. Usa solo esas horas en la columna `hora`. Si pones otra, el video sale en la siguiente ronda.
+
 Reglas:
 - Videos .mp4, 9:16, menos de 100 MB, nombres sin espacios ni tildes.
 - Solo se agregan líneas con estado `pendiente`, ya aprobadas por Pía.
