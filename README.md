@@ -24,7 +24,7 @@ Un solo calendario para todas las cuentas. Una línea por video:
 | estado | pendiente / publicado / error | pendiente |
 
 ## Horarios de publicación
-La tarea automática corre 3 veces al día: **10:00, 18:00 y 20:00 (hora de Chile)**. Usa solo esas horas en la columna `hora`. Si pones otra, el video sale en la siguiente ronda.
+La tarea automática corre 3 veces al día: **14:00, 18:00 y 20:00 (hora de Chile)**. Usa solo esas horas en la columna `hora`. Si pones otra, el video sale en la siguiente ronda.
 
 Reglas:
 - Videos .mp4, 9:16, menos de 100 MB, nombres sin espacios ni tildes.
