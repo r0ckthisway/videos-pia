@@ -1,8 +1,9 @@
 # videos-pia
 
-Buzón de reels de Pía. Los chats de Claude Code dejan aquí los videos y el calendario; una tarea automática diaria los publica en Instagram con Windsor.ai.
+Buzón de reels de Pía. Los chats de Claude Code dejan aquí los videos y el calendario; una tarea automática los publica en Instagram y YouTube con Windsor.ai.
 
 ## Carpetas (una por cuenta)
+Los videos de una cuenta van en su carpeta, sean para Instagram o YouTube.
 | Carpeta | Cuenta de Instagram | ID Windsor |
 |---|---|---|
 | `art-history/` | Art History (@artathistory) | 17841407071138428 |
@@ -10,24 +11,33 @@ Buzón de reels de Pía. Los chats de Claude Code dejan aquí los videos y el ca
 | `dermic-laser/` | Dermic Láser (@dermiclaser.studio) | 17841448981482014 |
 | `vexia-labs/` | Vexia Labs (@vexialabs) | 17841428109354020 |
 
+### YouTube
+| Carpeta | Canal | ID Windsor (connector youtube) |
+|---|---|---|
+| `art-history/` | Art At History | 138820 |
+
 ## calendario.csv
 Un solo calendario para todas las cuentas. Una línea por video:
 
 | Columna | Formato | Ejemplo |
 |---|---|---|
 | fecha | AAAA-MM-DD | 2026-12-01 |
-| hora | HH:MM, hora de Chile | 19:00 |
+| hora | HH:MM, hora de Chile | 18:00 |
 | cuenta | nombre de la carpeta | art-history |
+| plataforma | instagram o youtube | instagram |
 | archivo | ruta dentro del repo | art-history/2026-12-01-la-noche-estrellada.mp4 |
-| portada | ruta del .jpg de portada (opcional; vacío = primer fotograma) | art-history/2026-12-01-la-noche-estrellada.jpg |
-| descripcion | caption aprobado, entre comillas dobles | "La historia detrás de..." |
+| portada | ruta del .jpg de portada (solo Instagram; vacío = primer fotograma) | art-history/2026-12-01-la-noche-estrellada.jpg |
+| titulo | solo YouTube, máx. 100 caracteres | La noche estrellada: lo que Van Gogh veía desde el asilo |
+| descripcion | Instagram: caption. YouTube: descripción (máx. 5.000 caracteres). Entre comillas dobles | "La historia detrás de..." |
+| etiquetas | solo YouTube, separadas por coma, entre comillas dobles | "historia del arte,van gogh,postimpresionismo" |
 | estado | pendiente / publicado / error | pendiente |
 
 ## Horarios de publicación
 La tarea automática corre 3 veces al día: **14:00, 18:00 y 20:00 (hora de Chile)**. Usa solo esas horas en la columna `hora`. Si pones otra, el video sale en la siguiente ronda.
 
 Reglas:
-- Videos .mp4, 9:16, menos de 100 MB, nombres sin espacios ni tildes.
+- Videos de Instagram .mp4, 9:16, menos de 100 MB, nombres sin espacios ni tildes.
+- Videos de YouTube: horizontales 16:9, menos de 100 MB (comprimir si hace falta). YouTube no recibe miniatura por esta vía: se elige automáticamente y Pía la cambia en YouTube Studio si quiere.
 - Portadas .jpg (JPEG, no PNG), 1080x1920, menos de 8 MB, mismo nombre que el video. Mantén el texto importante en el centro: en la grilla del perfil Instagram recorta arriba y abajo.
 - Solo se agregan líneas con estado `pendiente`, ya aprobadas por Pía.
 - La tarea automática cambia el estado a `publicado` (o `error`) y borra el video y la portada publicados.
