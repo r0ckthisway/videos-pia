@@ -33,7 +33,10 @@ Un solo calendario para todas las cuentas. Una línea por video:
 | estado | pendiente / publicado / error | pendiente |
 
 ## Horarios de publicación
-La tarea automática corre 3 veces al día: **14:00, 18:00 y 20:00 (hora de Chile)**. Usa solo esas horas en la columna `hora`. Si pones otra, el video sale en la siguiente ronda.
+La tarea automática corre a las **06:50, 13:50, 17:50 y 19:50 (hora de Chile)**.
+
+- **Instagram:** usa solo las horas 14:00, 18:00 o 20:00 en la columna `hora`. Si pones otra, el video sale en la siguiente ronda.
+- **YouTube:** pon en `hora` la hora a la que quieres que se publique (cualquier hora). La ronda de las 06:50 sube todos los videos de YouTube del día como programados y YouTube los publica solo a esa hora. Se suben temprano porque el cupo diario de subidas de Windsor a YouTube es compartido y se agota durante el día.
 
 Reglas:
 - Videos de Instagram .mp4, 9:16, menos de 100 MB, nombres sin espacios ni tildes.
