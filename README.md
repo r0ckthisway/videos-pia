@@ -34,10 +34,10 @@ Un solo calendario para todas las cuentas. Una línea por video:
 | estado | pendiente / publicado / error | pendiente |
 
 ## Horarios de publicación
-La tarea automática corre 3 veces al día: **13:50, 18:50 y 19:50 (hora de Chile)**.
+La tarea automática corre 3 veces al día: **13:58, 18:58 y 19:58 (hora de Chile)**.
 
 - **Instagram:** usa solo las horas **14:00, 19:00 o 20:00** en la columna `hora` (Dermic Láser: video diario a las 19:00). Si pones otra, el video sale en la siguiente ronda.
-- **YouTube:** pon en `hora` la hora a la que quieres que se publique (cualquier hora). La ronda de las 13:50 sube los videos de YouTube del día como programados y YouTube los publica solo a esa hora.
+- **YouTube:** pon en `hora` la hora a la que quieres que se publique (cualquier hora). La ronda de las 13:58 sube los videos de YouTube del día como programados y YouTube los publica solo a esa hora.
 
 Reglas:
 - Videos de Instagram .mp4, 9:16, menos de 100 MB, nombres sin espacios ni tildes.
